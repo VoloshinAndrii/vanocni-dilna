@@ -27,6 +27,10 @@
                 Console.WriteLine($"{count}. {darek}");
                 count++;
             }
+
+            Console.WriteLine("Pocet darku: " + darky.Count);
+
+            Console.ReadKey();
         }
     }
 }
