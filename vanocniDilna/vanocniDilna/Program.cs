@@ -10,11 +10,23 @@
             List<string> darky = new List<string>();
             string user = " ";
 
-            while (user != "") {
+            while (user != "") 
+            {
                 Console.WriteLine("Enter darek:");
                 user = Console.ReadLine();
-                darky.Add(user);
-            } 
+                if (user != "")
+                {
+                    darky.Add(user);
+                }
+            }
+
+            int count = 1;
+
+            foreach(string darek in darky)
+            {
+                Console.WriteLine($"{count}. {darek}");
+                count++;
+            }
         }
     }
 }
